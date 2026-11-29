@@ -183,7 +183,7 @@
     var h = '<section class="sheet" data-sheet><div class="wrap prof">' +
       '<div class="prof__photo" data-depth="-.05">' +
       U.photo(main, { frame: PORTRAITS[i], alt: "Ảnh " + name, eager: true, style: "transform:rotate(-2deg)" }) +
-      U.ribbon(2, name, "--fs:clamp(1.1rem,2.4vw,1.7rem)") +
+      U.ribbon(2, name, "--fs:clamp(1.3rem,2.8vw,2.1rem)") +
       "</div>" +
       '<div class="prof__info">' +
       '<div class="idcard" data-reveal="paper" data-rot="-.8">' + U.tape(4, "--w:130px;--r:4deg;right:30px;top:-16px") +

@@ -84,8 +84,9 @@
 
   function ribbon(n, text, style) {
     var ar = { 1: 3.876, 2: 2.604, 3: 2.813 }[n];
-    var ty = { 1: "-12%", 2: "0%", 3: "-6%" }[n];
-    return '<span class="ribbon" style="--ar:' + ar + ";--ty:" + ty + ";" + (style || "") + '"><img src="' + IMG + "ribbon/ribbon-" + n + '.webp" alt="" aria-hidden="true"><span>' + esc(text) + "</span></span>";
+    /* vertical centre of the straight band, measured on each ribbon image */
+    var cy = { 1: "33%", 2: "66%", 3: "45%" }[n];
+    return '<span class="ribbon" style="--ar:' + ar + ";--cy:" + cy + ";--n:" + Math.max(4, String(text).length) + ";" + (style || "") + '"><img src="' + IMG + "ribbon/ribbon-" + n + '.webp" alt="" aria-hidden="true"><span>' + esc(text) + "</span></span>";
   }
 
   var D = {

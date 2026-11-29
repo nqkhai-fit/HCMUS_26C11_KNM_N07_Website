@@ -132,9 +132,9 @@ a:hover .ph { transform: translateY(-6px) rotate(-.6deg); filter: drop-shadow(0 
 .label--rust { background: var(--terracotta); color: var(--ivory); }
 
 /* ---------- ribbon banner heading ---------- */
-.ribbon { position: relative; display: inline-grid; place-items: center; width: var(--w, min(520px, 90%)); aspect-ratio: var(--ar, 3.2); }
+.ribbon { position: relative; container-type: inline-size; display: inline-grid; place-items: center; width: var(--w, min(520px, 90%)); aspect-ratio: var(--ar, 3.2); }
 .ribbon img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; filter: var(--drop); }
-.ribbon span { position: relative; font-family: var(--display); text-transform: uppercase; font-size: var(--fs, clamp(1rem, 2vw, 1.5rem)); letter-spacing: .12em; color: var(--ink); transform: translateY(var(--ty, -8%)); }
+.ribbon span { position: absolute; left: 22%; right: 22%; top: var(--cy, 50%); transform: translateY(-50%); text-align: center; line-height: 1; padding-top: .12em; white-space: nowrap; text-indent: .12em; font-family: var(--display); text-transform: uppercase; font-size: min(var(--fs, clamp(1rem, 2vw, 1.5rem)), calc(50cqw / (var(--n) * .82))); letter-spacing: .12em; color: var(--ink); }
 
 /* ---------- section heading ---------- */
 .sec-head { position: relative; margin-bottom: clamp(28px, 4vw, 52px); }
