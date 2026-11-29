@@ -1,0 +1,111 @@
+/* ==========================================================================
+   LOADER: a wooden study desk, the diary lies on it and opens
+   ========================================================================== */
+.ld {
+  position: fixed; inset: 0; z-index: 400; overflow: hidden; background: #120a05;
+  --bw: min(34vw, 42vh, 400px);
+  --bh: calc(var(--bw) * 1.36);
+}
+@media (orientation: portrait) { .ld { --bw: min(44vw, 30vh, 340px); } }
+.ld__scene { position: absolute; inset: -4%; transform-origin: 50% 55%; }
+.ld__desk { position: absolute; inset: 0; background: #2a190e url("../img/desk/wood.jpg") center / cover; }
+.ld__light { /* desk lamp pool of warm light */
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 46% 52% at 50% 50%, rgba(255, 205, 140, .42), rgba(255, 170, 90, .12) 55%, transparent 75%),
+    radial-gradient(ellipse at 50% 50%, transparent 30%, rgba(8, 4, 1, .82) 95%);
+  mix-blend-mode: normal;
+}
+.ld__dust { position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image: radial-gradient(circle, rgba(255, 230, 190, .5) 0 1px, transparent 1.5px), radial-gradient(circle, rgba(255, 230, 190, .35) 0 1px, transparent 1.5px);
+  background-size: 190px 170px, 260px 230px; background-position: 0 0, 70px 90px;
+  -webkit-mask: radial-gradient(ellipse 40% 45% at 50% 45%, #000, transparent 80%); mask: radial-gradient(ellipse 40% 45% at 50% 45%, #000, transparent 80%);
+}
+
+.ld__stage { position: absolute; inset: 0; display: grid; place-items: center; perspective: 1800px; perspective-origin: 50% 30%; }
+.ld__book {
+  position: relative; width: calc(var(--bw) * 2); height: var(--bh);
+  transform-style: preserve-3d; transform: rotateX(36deg) rotateZ(-7deg) translateX(calc(var(--bw) * -.5));
+}
+.ld__shadow {
+  position: absolute; left: 50%; top: 4%; width: calc(var(--bw) * 1.02); height: 100%;
+  background: rgba(0, 0, 0, .55); filter: blur(18px); transform: translate(10px, 18px) translateZ(-10px); border-radius: 6px;
+}
+
+/* shared half-page geometry: everything hinges on the spine (left edge of right half) */
+.ld__half { position: absolute; left: 50%; top: 0; width: var(--bw); height: 100%; transform-origin: left center; transform-style: preserve-3d; }
+.ld__face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
+.ld__face--back { transform: rotateY(180deg); }
+
+/* back cover + page block (thickness via stacked shadows) */
+.ld__back { background: linear-gradient(135deg, #5a2a22, #3a1913); border-radius: 2px 8px 8px 2px; transform: translateZ(-6px); box-shadow: 0 0 0 1px #2a110c; }
+.ld__block {
+  top: 3%; width: calc(var(--bw) * .965); height: 94%;
+  background: #efe4cc url("../img/paper/aged.jpg") center / cover;
+  transform: translateZ(-3px);
+  box-shadow: 1px 1px 0 #d8c8a6, 2px 2px 0 #e6d8bb, 3px 3px 0 #d3c19c, 4px 4px 0 #e2d3b4, 5px 5px 0 #cfbd97, 6px 6px 0 #ad9a74;
+}
+.ld__page { background: #f1e7d0 url("../img/paper/aged.jpg") center / cover; }
+.ld__page::after { /* gutter shadow */
+  content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 22%;
+  background: linear-gradient(90deg, rgba(60, 40, 20, .32), transparent);
+}
+.ld__face--back.ld__page::after { left: auto; right: 0; background: linear-gradient(270deg, rgba(60, 40, 20, .32), transparent); }
+.ld__lines { position: absolute; inset: 14% 10% 10% 14%; background: repeating-linear-gradient(transparent 0 calc(var(--bw) * .068 - 1px), rgba(90, 58, 36, .16) 0 calc(var(--bw) * .068)); }
+
+.ld__leaf { top: 3%; height: 94%; width: calc(var(--bw) * .965); }
+
+/* front cover */
+.ld__cover { transform: translateZ(1px); }
+.ld__leather {
+  border-radius: 2px 8px 8px 2px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .15 0 0 0 0 .07 0 0 0 0 .04 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 35% 30%, #7a3a2c, #4a1f17 70%, #33140e);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .4), inset 6px 0 10px -4px rgba(0, 0, 0, .55), inset 0 0 40px rgba(0, 0, 0, .35);
+}
+.ld__leather::before { /* blind-embossed border */
+  content: ""; position: absolute; inset: 6%; border: 1px solid rgba(210, 160, 110, .35); box-shadow: 0 0 0 4px transparent, inset 0 0 0 4px rgba(0, 0, 0, .12);
+  outline: 1px solid rgba(0, 0, 0, .25); outline-offset: 5px; border-radius: 2px;
+}
+.ld__spine { position: absolute; left: 0; top: 0; bottom: 0; width: 7%; background: linear-gradient(90deg, rgba(0, 0, 0, .45), rgba(255, 255, 255, .06) 60%, rgba(0, 0, 0, .3)); }
+.ld__corner { position: absolute; width: 13%; aspect-ratio: 1; background: linear-gradient(135deg, #e1c27a, #a37a32 60%, #6d4f1d); }
+.ld__corner--tr { right: 0; top: 0; clip-path: polygon(0 0, 100% 0, 100% 100%); border-top-right-radius: 8px; }
+.ld__corner--br { right: 0; bottom: 0; clip-path: polygon(100% 0, 100% 100%, 0 100%); border-bottom-right-radius: 8px; }
+.ld__label {
+  position: absolute; left: 16%; right: 10%; top: 26%; padding: 8% 6% 6%; text-align: center;
+  background: #c8a477 url("../img/paper/kraft-2.jpg") center / 300px; color: var(--ink);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .45), inset 0 0 0 1px rgba(60, 30, 10, .25);
+  transform: rotate(-1.2deg);
+}
+.ld__label::before { content: ""; position: absolute; inset: 5%; border: 1px dashed rgba(42, 28, 19, .45); }
+.ld__label b { display: block; font-family: var(--display); font-weight: 400; font-size: calc(var(--bw) * .115); line-height: 1; letter-spacing: .04em; }
+.ld__label span { display: block; font-family: var(--hand); font-size: calc(var(--bw) * .068); margin-top: .35em; -webkit-text-stroke: .3px currentColor; }
+.ld__year { position: absolute; left: 0; right: 0; bottom: 12%; text-align: center; font-family: var(--display); color: rgba(225, 190, 130, .75); letter-spacing: .4em; font-size: calc(var(--bw) * .05); }
+.ld__band { /* elastic closure band */
+  position: absolute; top: -2%; bottom: -2%; right: 14%; width: 5.5%;
+  background: linear-gradient(90deg, #2d120c, #5b2219 40%, #3a160f); box-shadow: 0 0 6px rgba(0, 0, 0, .5);
+  transform: translateZ(2px);
+}
+.ld__endpaper {
+  background: #d9c8a5 url("../img/paper/kraft-3.jpg") center / 280px;
+  border-radius: 8px 2px 2px 8px;
+}
+.ld__endpaper::after { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 20%; background: linear-gradient(270deg, rgba(40, 20, 8, .4), transparent); }
+.ld__owner { position: absolute; left: 14%; right: 18%; top: 34%; text-align: center; color: var(--ink); }
+.ld__owner small { display: block; font-family: var(--display); font-size: calc(var(--bw) * .04); letter-spacing: .22em; text-transform: uppercase; color: var(--ink-2); }
+.ld__owner span { display: block; font-family: var(--hand); font-size: calc(var(--bw) * .1); -webkit-text-stroke: .4px currentColor; margin-top: .2em; line-height: 1.1; }
+.ld__owner i { display: block; height: 1px; margin: .6em 12%; background: rgba(42, 28, 19, .5); }
+
+/* final spread content */
+.ld__spread-l, .ld__spread-r { position: absolute; inset: 12% 12% 10% 12%; color: var(--ink); }
+.ld__spread-l { display: grid; align-content: center; text-align: center; }
+.ld__spread-l small { font-family: var(--hand); font-size: calc(var(--bw) * .075); -webkit-text-stroke: .3px currentColor; color: var(--ink-2); }
+.ld__spread-l b { font-family: var(--display); font-weight: 400; font-size: calc(var(--bw) * .19); line-height: 1; margin-top: .1em; }
+.ld__spread-l img { width: 34%; margin: 10% auto 0; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .3)); }
+.ld__spread-r h3 { margin: 6% 0 8%; font-family: var(--display); font-weight: 400; font-size: calc(var(--bw) * .085); letter-spacing: .1em; }
+.ld__spread-r ol { margin: 0; padding: 0; list-style: none; display: grid; gap: calc(var(--bw) * .03); }
+.ld__spread-r li { display: flex; gap: .6em; font-family: var(--hand); font-size: calc(var(--bw) * .072); -webkit-text-stroke: .3px currentColor; border-bottom: 1px dotted rgba(42, 28, 19, .35); padding-bottom: .15em; }
+.ld__spread-r li em { font-style: normal; font-family: var(--display); font-size: .7em; color: var(--terracotta); padding-top: .25em; }
+
+.ld__fade { position: absolute; inset: 0; background: var(--cream) url("../img/paper/aged.jpg") center / cover; opacity: 0; pointer-events: none; }
