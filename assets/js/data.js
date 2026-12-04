@@ -36,10 +36,10 @@ window.N7_DATA = {
 
   /* Thông tin liên hệ (chân trang mọi trang) */
   contact: {
-    phone: "",
-    zalo: "",
-    email: "",
-    facebook: { label: "", url: "" }
+    phone: "0962804560",
+    zalo: "0962804560",
+    email: "nqkhai2621@clc.fitus.edu.vn",
+    facebook: { label: "", url: "https://www.facebook.com/khai.mice/?locale=vi_VN" }
   },
 
   /* 7 thành viên. "id" là tên file ảnh và đường link trang cá nhân. */
@@ -50,25 +50,25 @@ window.N7_DATA = {
         date: "01/12/2026",
         body: "Khi còn cấp 3, mình luôn rất sợ những việc làm nhóm và được nghe kể là lên đã học sẽ tương tự, sẽ có lần phải \"gánh team 😭\", rất rất mệt và bất lực luôn:)) Nhưng mà khi được học kỹ năng mềm ở đại học, ban đầu mình cứ nghĩ là môn này chẳng cần thiết mấy=)))Nhưng có lẽ mình đã lầm, thật ra nếu không có môn kĩ năng mềm và lúc đó Khải không mời mình vào nhóm 7 thì có lẽ mình đã không bao giờ biết làm nhóm một cách minh bạch, có kế hoạch. Tính ra như được khai sáng luôn ấy. Mình xin chân thành cảm ơn mọi người đã đồng hành với mình trên chặng hành trình này, cùng nhau có những trải nghiệm đẹp và kinh nghiệm làm việc nhóm quý giá."
       }] },
-    { id: "huy", name: "Huy", role: "Thành viên, biên kịch, diễn viên chính", age: "18", birthday: "", short: "Vui vẻ, hòa đồng một khi đã làm quen, không thì khá nhút nhát và tự ti.", bio: "Học sinh chuyên Anh nhưng lại đi học IT :)))\nMình rất thích giải đố (kiểu cipher các thứ ý)\nTheo đuổi ước mơ làm gamedev và VFX artist",
+    { id: "huy", name: "Huy", role: "Thành viên, biên kịch, diễn viên chính", age: "18", birthday: "02/03/2008", short: "Vui vẻ, hòa đồng một khi đã làm quen, không thì khá nhút nhát và tự ti.", bio: "Học sinh chuyên Anh nhưng lại đi học IT :)))\nMình rất thích giải đố (kiểu cipher các thứ ý)\nTheo đuổi ước mơ làm gamedev và VFX artist",
       blogs: [{ title: "", date: "", body: "" }] },
-    { id: "hong-dao", name: "Hồng Đào", role: "Thư ký, biên kịch, diễn viên", age: "18", birthday: "", short: "Mình thích chụp ảnh và nghe nhạc :D", bio: "",
+    { id: "hong-dao", name: "Hồng Đào", role: "Thư ký, biên kịch, diễn viên", age: "18", birthday: "05/09/2008", short: "Mình thích chụp ảnh và nghe nhạc :D", bio: "",
       blogs: [{ title: "", date: "", body: "" }] },
-    { id: "khai", name: "Khải", role: "Trưởng nhóm, quay dựng", age: "18", birthday: "", short: "Vừa cọc vừa hiền:>", bio: "Bóng chuyền, chạy bộ, chơi game",
+    { id: "khai", name: "Khải", role: "Trưởng nhóm, quay dựng", age: "18", birthday: "18/03/2008", short: "Vừa cọc vừa hiền:>", bio: "Bóng chuyền, chạy bộ, chơi game",
       blogs: [{
         title: "Ngày đầu lập nhóm",
         date: "12/1/2026",
         body: "Tính ra nhóm mình hên ghe!! Lúc đầu tạo nhóm tui chỉ đi xung quanh gọi mọi người vào nhóm thoi mà trộm vía các thành viên ai cũng chu đáo, hòa đồng và chăm chỉ."
       }] },
-    { id: "tai", name: "Tài", role: "Thành viên, diễn viên", age: "18", birthday: "", short: "Vui tính, thân thiện", bio: "Thích đá banh, code",
+    { id: "tai", name: "Tài", role: "Thành viên, diễn viên", age: "18", birthday: "14/10/2008", short: "Vui tính, thân thiện", bio: "Thích đá banh, code",
       blogs: [{ title: "", date: "", body: "" }] },
-    { id: "phuc", name: "Phúc", role: "Thành viên, diễn viên", age: "18", birthday: "", short: "Ít nói, hoà đồng", bio: "Sở thích là bóng đá, game và coding",
+    { id: "phuc", name: "Phúc", role: "Thành viên, diễn viên", age: "18", birthday: "25/06/2008", short: "Ít nói, hoà đồng", bio: "Sở thích là bóng đá, game và coding",
       blogs: [{
         title: "Lần đầu với Team 07",
         date: "02/12/2026",
         body: "Lúc phải đi chọn nhóm cho môn KNM để làm đồ án tôi không biết chọn team nào nên cứ ngồi yên cho duyên tự đến. Cũng may là được vô chung team với những người siêu tốt, hay giúp đỡ lẫn nhau và chăm chỉ. Mong sau bao cố gắng cùng nhau thì thành quả sẽ được gặt hái và đạt kết quả cao."
       }] },
-    { id: "khanh", name: "Khánh", role: "Thành viên, diễn viên", age: "18", birthday: "", short: "Não cá vàng :<", bio: "Thích thể thao (điện tử), lập trình thi đấu, nghe nhạc",
+    { id: "khanh", name: "Khánh", role: "Thành viên, diễn viên", age: "18", birthday: "21/06/2008", short: "Não cá vàng :<", bio: "Thích thể thao (điện tử), lập trình thi đấu, nghe nhạc",
       blogs: [{
         title: "Journey with N07-KNM",
         date: "01/12/2026",
