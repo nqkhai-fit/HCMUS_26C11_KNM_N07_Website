@@ -50,9 +50,9 @@ window.N7_DATA = {
         date: "01/12/2026",
         body: "Khi còn cấp 3, mình luôn rất sợ những việc làm nhóm và được nghe kể là lên đã học sẽ tương tự, sẽ có lần phải \"gánh team 😭\", rất rất mệt và bất lực luôn :)) Nhưng mà khi được học kỹ năng mềm ở đại học, ban đầu mình cứ nghĩ là môn này chẳng cần thiết mấy =))) Nhưng có lẽ mình đã lầm, thật ra nếu không có môn kĩ năng mềm và lúc đó Khải không mời mình vào nhóm 7 thì có lẽ mình đã không bao giờ biết làm nhóm một cách minh bạch, có kế hoạch. Tính ra như được khai sáng luôn ấy. Mình xin chân thành cảm ơn mọi người đã đồng hành với mình trên chặng hành trình này, cùng nhau có những trải nghiệm đẹp và kinh nghiệm làm việc nhóm quý giá."
       }] },
-    { id: "huy", name: "Huy", role: "Thành viên, biên kịch, diễn viên chính", age: "", birthday: "", short: "", bio: "",
+    { id: "huy", name: "Huy", role: "Thành viên, biên kịch, diễn viên chính", age: "18", birthday: "02/03/2008", short: "", bio: "",
       blogs: [{ title: "", date: "", body: "" }] },
-    { id: "hong-dao", name: "Hồng Đào", role: "Thư ký, biên kịch, diễn viên", age: "", birthday: "", short: "", bio: "",
+    { id: "hong-dao", name: "Hồng Đào", role: "Thư ký, biên kịch, diễn viên", age: "18", birthday: "05/09/2008", short: "", bio: "",
       blogs: [{ title: "", date: "", body: "" }] },
     { id: "khai", name: "Khải", role: "Trưởng nhóm, quay dựng", age: "18", birthday: "18/03/2008", short: "Vừa cọc vừa hiền:>", bio: "Bóng chuyền, chạy bộ, chơi game",
       blogs: [{
@@ -66,7 +66,7 @@ window.N7_DATA = {
         date: "01/12/2026",
         body: "Ở trường cấp 3 của mình mọi năm đều sẽ có tổ chức lễ hội trại xuân để chuẩn bị đón tết, thường thì sẽ diễn ra vào khoảng 2 tuần trước tết, trại xuân cho phép các học sinh trong trường tham gia dựng trại, nhảy múa,... Nói chung là rất nhiều hoạt động và đặc biệt là có thể ở lại trường qua đêm trại xuân. Nhưng điều làm mình nhớ lại là 2 ngày trước khi trại xuân diễn ra, bọn nhóm lớp mình đã rủ rê nhau ngủ lại ở trường, và dĩ nhiên nếu bị phát hiện thì tụi mình sẽ bị kỷ luật rất nặng, nhưng bọn mình vẫn làm, vì bọn mình biết đây có thể là lần cuối có thể ngồi với nhau lâu tới như vậy, và đêm hôm đó bọn mình thật sự đã ngồi với nhau tâm sự cho tới sáng rồi về. Mình thật sự rất nhớ khoảnh khắc ấy và rất muốn quay trở lại một lần nữa."
       }] },
-    { id: "phuc", name: "Phúc", role: "Thành viên, diễn viên", age: "", birthday: "", short: "", bio: "",
+    { id: "phuc", name: "Phúc", role: "Thành viên, diễn viên", age: "18", birthday: "25/06/2008", short: "", bio: "",
       blogs: [{ title: "", date: "", body: "" }] },
     { id: "khanh", name: "Khánh", role: "Thành viên, diễn viên", age: "18", birthday: "21/06/2008", short: "Não cá vàng :<", bio: "Thích thể thao ( điện tử ), lập trình thi đấu, nghe nhạc",
       blogs: [{
