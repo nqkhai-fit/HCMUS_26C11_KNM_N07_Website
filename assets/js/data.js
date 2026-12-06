@@ -52,7 +52,7 @@ window.N7_DATA = {
       }] },
     { id: "huy", name: "Huy", role: "Thành viên, biên kịch, diễn viên chính", age: "18", birthday: "02/03/2008", short: "Vui vẻ, hòa đồng một khi đã làm quen, không thì khá nhút nhát và tự ti.", bio: "Học sinh chuyên Anh nhưng lại đi học IT :)))\nMình rất thích giải đố (kiểu cipher các thứ ý)\nTheo đuổi ước mơ làm gamedev và VFX artist",
       blogs: [{ title: "", date: "", body: "" }] },
-    { id: "hong-dao", name: "Hồng Đào", role: "Thư ký, biên kịch, diễn viên", age: "18", birthday: "05/09/2008", short: "Mình thích chụp ảnh và nghe nhạc :D", bio: "",
+    { id: "dao", name: "Hồng Đào", role: "Thư ký, biên kịch, diễn viên", age: "18", birthday: "05/09/2008", short: "Mình thích chụp ảnh và nghe nhạc :D", bio: "",
       blogs: [{ title: "", date: "", body: "" }] },
     { id: "khai", name: "Khải", role: "Trưởng nhóm, quay dựng", age: "18", birthday: "18/03/2008", short: "Vừa cọc vừa hiền:>", bio: "Bóng chuyền, chạy bộ, chơi game",
       blogs: [{
