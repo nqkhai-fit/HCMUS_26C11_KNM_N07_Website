@@ -38,9 +38,9 @@
   --fs-h1: clamp(3rem, 8vw, 6.4rem);
   --fs-h2: clamp(2.1rem, 4.6vw, 3.6rem);
   --fs-h3: clamp(1.5rem, 2.6vw, 2.1rem);
-  --fs-label: clamp(.78rem, .9vw, .9rem);
+  --fs-label: clamp(0.78rem, 0.9vw, 0.9rem);
   --fs-body: clamp(1.8rem, 1.4vw + 1.4rem, 2.35rem);
-  --fs-small: clamp(1.3rem, .6vw + 1.05rem, 1.5rem);
+  --fs-small: clamp(1.5rem, 0.8vw + 1.25rem, 1.7rem);
 
   /* layout */
   --gutter: clamp(16px, 4vw, 64px);
