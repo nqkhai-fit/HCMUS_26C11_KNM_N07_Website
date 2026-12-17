@@ -96,20 +96,20 @@ window.N7_DATA = {
         title: "Câu chuyện hậu trường",
         from: "Cả nhóm",
         qa: [
-          { q: "Có kỉ niệm đáng nhớ nào trong buổi quay phim không?", a: "Khải: Mọi người cười to quá bị thư viện nhắc nhở nè:D\nHuy: Chứng kiến cảnh script của mình bị 97% AI :))))\nBình: Cười=))) nhiều đến mức bị thư viện nhắc" },
-          { q: "Cảnh quay nào đã phải quay lại nhiều nhất, và vì sao?", a: "Khải: Phân cảnh thoại của Khánh - Chuyên gia quên lời, thành viên nhiều clip hậu trường nhất.\nHuy: Cùng ý với Khải. Có lẽ có cả các cảnh của tui tại cứ hở tí là cười, phải quay lại.\nBình: Chắc là Khánh=)))" },
-          { q: "Có tình huống nào mọi người đã phải chỉnh sửa kịch bản ngay trên \"phim trường\" không? Chuyện gì đã xảy ra, sao mọi người lại thay đổi?", a: "Khải: Phân cảnh kế cuối, phải sửa lại cả một phân cảnh khi đang quay bởi vì nội dung không hợp lý và mơ hồ.\nHuy: Có thay đổi một chút ở phần intro, cụ thể là phần Bình đứng lên hỏi. Câu hỏi ban đầu dùng ngôn từ không hợp lý, dễ gây khó hiểu.\nBình: Có=)) mấy phần khá là ẢO nên tụi mình đã sửa" },
-          { q: "Trong lúc thực hiện các cảnh quay, mọi người đã gặp những khó khăn gì?", a: "Khải: Có khó nhưng không đáng kể bởi vì cả nhóm ai cũng giữ thái độ tích cực và cực kì hợp tác vì thế đã tạo ra những cảnh quay tuyệt vời\nHuy: CƯỜI QUÁ NHIỀU!!!! :)))\nBình: Khá là suôn sẻ, ez bro." }
+          { q: "Có kỉ niệm đáng nhớ nào trong buổi quay phim không?", a: "Khải: Mọi người cười to quá bị thư viện nhắc nhở nè:D \nHuy: Chứng kiến cảnh script của mình bị 97% AI :)))) \nBình: Cười=))) nhiều đến mức bị thư viện nhắc" },
+          { q: "Cảnh quay nào đã phải quay lại nhiều nhất, và vì sao?", a: "Khải: Phân cảnh thoại của Khánh - Chuyên gia quên lời, thành viên nhiều clip hậu trường nhất. \nHuy: Cùng ý với Khải. Có lẽ có cả các cảnh của tui tại cứ hở tí là cười, phải quay lại. \nBình: Chắc là Khánh=)))" },
+          { q: "Có tình huống nào mọi người đã phải chỉnh sửa kịch bản ngay trên \"phim trường\" không? Chuyện gì đã xảy ra, sao mọi người lại thay đổi?", a: "Khải: Phân cảnh kế cuối, phải sửa lại cả một phân cảnh khi đang quay bởi vì nội dung không hợp lý và mơ hồ. \nHuy: Có thay đổi một chút ở phần intro, cụ thể là phần Bình đứng lên hỏi. Câu hỏi ban đầu dùng ngôn từ không hợp lý, dễ gây khó hiểu.\nBình: Có=)) mấy phần khá là ẢO nên tụi mình đã sửa" },
+          { q: "Trong lúc thực hiện các cảnh quay, mọi người đã gặp những khó khăn gì?", a: "Khải: Có khó nhưng không đáng kể bởi vì cả nhóm ai cũng giữ thái độ tích cực và cực kì hợp tác vì thế đã tạo ra những cảnh quay tuyệt vời\nHuy: CƯỜI QUÁ NHIỀU!!!! :))) \nBình: Khá là suôn sẻ, ez bro." }
         ]
       },
       {
         title: "Phỏng vấn diễn viên chính",
         from: "Bình và Huy",
         qa: [
-          { q: "Khó khăn lớn nhất khi thực hiện vai diễn này là gì?", a: "Bình: Nhìn mặt thằng Huy mắc cười:))\nHuy: Cười. Hở tí là cười." },
-          { q: "Bạn có học được gì từ vai diễn không?", a: "Huy: Nhớ đi họp đúng giờ.\nBình: Chắc là học được cách hòa đồng với bạn bè trong môi trường mới." },
-          { q: "Bạn có thấy được phần nào bản thân trong vai diễn này không? Có từng gặp những trường hợp tương tự ngoài đời chưa?", a: "Bình: Bản thân thì chắc là không còn người khác thì có rồi.\nHuy: Hơi hơi á, mình spam AI khá là nhiều, nhưng mà phần lớn là cho dự án cá nhân. Còn ngoài đời thì chưa, mọi người không quá quan trọng việc sử dụng AI, cho rằng là mình có ghi lại nhật ký." },
-          { q: "Bạn nghĩ điều thú vị trong tính cách của nhân vật này là gì?", a: "Huy: \"Cậu đang hỏi để biết sự thật, hay hỏi để bắt tớ nhận một tội mà các cậu cho rằng tớ mắc phải?\" Holy aura\nBình: Có vẻ độc tày.🗿🥀" }
+          { q: "Khó khăn lớn nhất khi thực hiện vai diễn này là gì?", a: "Bình: Nhìn mặt thằng Huy mắc cười:)) \nHuy: Cười. Hở tí là cười." },
+          { q: "Bạn có học được gì từ vai diễn không?", a: "Huy: Nhớ đi họp đúng giờ. \nBình: Chắc là học được cách hòa đồng với bạn bè trong môi trường mới." },
+          { q: "Bạn có thấy được phần nào bản thân trong vai diễn này không? Có từng gặp những trường hợp tương tự ngoài đời chưa?", a: "Bình: Bản thân thì chắc là không còn người khác thì có rồi. \nHuy: Hơi hơi á, mình spam AI khá là nhiều, nhưng mà phần lớn là cho dự án cá nhân. Còn ngoài đời thì chưa, mọi người không quá quan trọng việc sử dụng AI, cho rằng là mình có ghi lại nhật ký." },
+          { q: "Bạn nghĩ điều thú vị trong tính cách của nhân vật này là gì?", a: "Huy: \"Cậu đang hỏi để biết sự thật, hay hỏi để bắt tớ nhận một tội mà các cậu cho rằng tớ mắc phải?\" Holy aura \nBình: Có vẻ độc tày.🗿🥀" }
         ]
       },
       {
