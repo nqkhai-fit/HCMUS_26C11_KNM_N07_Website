@@ -39,7 +39,7 @@ window.N7_DATA = {
     phone: "0962804560",
     zalo: "0962804560",
     email: "nqkhai2621@clc.fitus.edu.vn",
-    facebook: { label: "", url: "https://www.facebook.com/khai.mice/?locale=vi_VN" }
+    facebook: { label: "https://www.facebook.com/khai.mice/?locale=vi_VN", url: "https://www.facebook.com/khai.mice/?locale=vi_VN" }
   },
 
   /* 7 thành viên. "id" là tên file ảnh và đường link trang cá nhân. */
