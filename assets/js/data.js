@@ -44,7 +44,7 @@ window.N7_DATA = {
 
   /* 7 thành viên. "id" là tên file ảnh và đường link trang cá nhân. */
   members: [
-    { id: "binh", name: "Bình", role: "Thành viên, diễn viên chính", age: "18", birthday: "", short: "Vui vẻ, Hòa đồng", bio: "Thích nấu ăn",
+    { id: "binh", name: "Bình", role: "Thành viên, diễn viên chính", age: "18", birthday: "08/12/2007", short: "Vui vẻ, Hòa đồng", bio: "Thích nấu ăn",
       blogs: [{
         title: "Hành trình cùng nhóm 7",
         date: "01/12/2026",
