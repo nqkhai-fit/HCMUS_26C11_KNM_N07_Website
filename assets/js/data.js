@@ -80,9 +80,9 @@ window.N7_DATA = {
     /* Tên phim / sản phẩm (lấy từ file hieuung.html, sửa nếu không đúng) */
     title: "Ignorance: Can It Be Changed? How?",
     /* ID video YouTube để Unlisted. Link https://youtu.be/abc123 thì điền "abc123" */
-    youtubeId: "",
+    youtubeId: "JbclEsSJl74",
     /* Link YouTube dự phòng, hiện ngay dưới video */
-    youtubeUrl: "",
+    youtubeUrl: "https://youtu.be/JbclEsSJl74",
     poster: "photos/poster.jpg",
     /* Giới thiệu nguồn gốc video, quá trình làm */
     intro: [
