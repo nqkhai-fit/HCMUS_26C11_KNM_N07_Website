@@ -85,8 +85,8 @@
       U.go("#thong-tin", "Lật trang") +
       "</div>" +
       '<div class="cover__photo" data-depth="-.06">' +
-      U.photo(g.photo, { frame: "pf-12", alt: "Ảnh nhóm 7, đủ các thành viên", caption: "Đủ bảy người", eager: true, emptyText: "Dán ảnh nhóm vào đây" }) +
-      '<div class="note-hand" data-reveal="hand">ảnh cả nhóm ' + U.D.arrowUp + "</div>" +
+      U.photo(g.photo, { frame: "pf-12", alt: "Ảnh nhóm 7, đủ các thành viên", caption: "Hình ảnh các thành viên nhóm 7", eager: true, emptyText: "Dán ảnh nhóm vào đây" }) +
+      '<div class="note-hand" data-reveal="hand"> ' + U.D.arrowUp + "</div>" +
       "</div>" +
       "</div>" +
       U.sticker("compass", "left:2%;bottom:4%;width:min(120px,17vw)", { depth: .22, live: true }) +
@@ -116,8 +116,8 @@
     h += '<section class="sheet" data-sheet>' +
       '<div class="wrap">' + U.head("Trang 03", "Mục lục") +
       '<div class="index">' +
-      idx("thanh-vien.html", "01", "Thành viên", "Bảy người, bảy trang hồ sơ. Bấm vào từng người để đọc blog.", 1, "einstein", -1.5) +
-      idx("san-pham.html", "02", "Sản phẩm", "Bộ phim của nhóm, hậu trường và những lá thư trao đổi.", 4, "cassette", 1) +
+      idx("thanh-vien.html", "01", "Thành viên", "Hãy cùng khám phá các diễn viên và những chia sẻ của họ về quá trình thực hiện bộ phim.", 1, "einstein", -1.5) +
+      idx("san-pham.html", "02", "Sản phẩm", "Xem bộ phim \“Ignorance: Can it be changed?\” và những câu chuyện hậu trường.", 4, "cassette", 1) +
       idx("tai-lieu.html", "03", "Tài liệu", "Biên bản thành lập, quy tắc và kế hoạch của nhóm.", 12, "books", -.8) +
       "</div>" +
       '<div class="faces">' + U.head("", "Những gương mặt", { cls: "center", size: "t-h3" }) +
@@ -144,7 +144,7 @@
     var h = '<section class="sheet" data-sheet><div class="wrap page-head">' +
       '<div class="labels" data-reveal="stagger">' + U.label("Hồ sơ", { r: -2 }) + U.label("7 trang", { r: 1.5, cls: "label--rust" }) + "</div>" +
       '<h1 class="t-h1" data-reveal="title">Thành viên</h1>' + U.D.underline +
-      '<p class="body-copy" data-reveal="hand">Mỗi trang là một người. Bấm vào một thành viên để mở thẻ tên và trang cá nhân của người đó.</p>' +
+      '<p class="body-copy" data-reveal="hand">Hãy cùng khám phá các diễn viên và những chia sẻ của họ về quá trình thực hiện bộ phim.</p>' +
       "</div>" +
       U.sticker("compass", "left:6%;top:24%;width:min(110px,16vw)", { depth: .3, live: true }) +
       U.sticker("leaf-3", "right:8%;top:16%;width:min(90px,13vw)", { depth: .5 }) +
@@ -161,7 +161,7 @@
         "</div>" +
         '<div class="mem__note">' +
         U.scrap([11, 6, 2, 15, 9, 10, 14][i],
-          '<span class="t-label">Giới thiệu sơ</span>' +
+          '<span class="t-label">Giới thiệu thành viên</span>' +
           '<h2 class="t-h2 mem__name">' + esc(name) + "</h2>" +
           '<span class="mem__role">' + txt(m.role, { short: true }) + "</span>" +
           '<p class="mem__short">' + txt(m.short, { lines: 2 }) + "</p>" +
@@ -260,7 +260,7 @@
       U.sticker("compass", "left:6%;top:30%;width:min(110px,16vw)", { depth: .25, live: true }) +
       U.sticker("leaf-5", "right:10%;bottom:10%;width:min(90px,13vw)", { depth: .45 }) +
       "</div>" +
-      '<div class="letters-intro">' + U.head("Ngay dưới poster", "Những lá thư trao đổi", { cls: "center" }) +
+      '<div class="letters-intro">' + U.head("", "Những lá thư trao đổi", { cls: "center" }) +
       '<p class="body-copy center" data-reveal="hand" style="margin-inline:auto">' + esc(p.lettersIntro) + "</p></div>" +
       '<div class="letters">' + p.letters.map(function (l, k) {
         return '<article class="letter" data-letter>' +
