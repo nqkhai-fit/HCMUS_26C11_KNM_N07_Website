@@ -36,8 +36,8 @@ window.N7_DATA = {
 
   /* Thông tin liên hệ (chân trang mọi trang) */
   contact: {
-    phone: "0962804560",
-    zalo: "0962804560",
+    phone: "0962804536",
+    zalo: "0962804536",
     email: "nqkhai2621@clc.fitus.edu.vn",
     facebook: { label: "Ngô Quang Khải", url: "https://www.facebook.com/khai.mice/?locale=vi_VN" }
   },
