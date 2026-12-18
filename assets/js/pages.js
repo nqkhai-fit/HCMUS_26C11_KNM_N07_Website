@@ -277,7 +277,7 @@
           '<div class="letter__paper">' + U.tape(k % 2 ? 2 : 5, "--w:110px;--r:" + (k % 2 ? 8 : -8) + "deg;" + (k % 2 ? "left" : "right") + ":30px;top:-14px") +
           '<span class="letter__from">Thư số ' + (k + 1) + ", từ " + esc(l.from) + "</span>" +
           '<h3 class="t-h2">' + esc(l.title) + "</h3>" +
-          '<ol class="qa">' + l.qa.map(function (x) { return '<li><p class="q">' + esc(x.q) + '</p><p class="a">' + txt(x.a, { lines: 2 }) + "</p></li>"; }).join("") + "</ol>" +
+          '<ol class="qa">' + l.qa.map(function (x) { return '<li><p class="q">' + esc(x.q) + '</p><p class="a">' + talk(x.a) + "</p></li>"; }).join("") + "</ol>" +
           '<p class="letter__sign">Thân gửi,<br>' + esc(l.from) + "</p></div></article>";
       }).join("") + "</div>" +
       "</div>" + U.pageNo(9) + "</section>";
