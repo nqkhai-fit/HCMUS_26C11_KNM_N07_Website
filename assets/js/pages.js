@@ -3,6 +3,15 @@
   "use strict";
   var S = window.N7_DATA, U = window.N7.ui;
   var esc = U.esc, txt = U.txt, filled = U.filled;
+  
+  /* câu trả lời dạng hội thoại: mỗi dòng "Tên: lời", tên in đậm */
+  function talk(v) {
+    if (!filled(v)) return txt(v, { lines: 2 });
+    return String(v).split("\n").filter(function (line) { return line.trim() !== ""; }).map(function (line) {
+      var m = line.match(/^([^:]{1,20}):\s+([\s\S]*)$/);
+      return '<span class="a__line">' + (m ? "<b>" + esc(m[1].trim()) + ":</b> " + esc(m[2].trim()) : esc(line.trim())) + "</span>";
+    }).join("");
+  }
 
   var NAV = [
     ["home", "index.html", "Nhóm"],
