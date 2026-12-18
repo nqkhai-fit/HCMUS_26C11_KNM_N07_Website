@@ -125,6 +125,9 @@
 .qa li::before { content: counter(q, decimal-leading-zero); font-family: var(--display); font-size: .85rem; color: var(--terracotta); padding-top: .35em; }
 .qa .q { margin: 0; color: var(--ink); -webkit-text-stroke: .45px currentColor; }
 .qa .a { grid-column: 2; margin: 2px 0 0; color: var(--ink-2); -webkit-text-stroke: .3px currentColor; }
+.qa .a__line { display: block; }
+.qa .a__line + .a__line { margin-top: 6px; }
+.qa .a__line b { color: var(--ink); font-weight: 700; }
 .letter__sign { text-align: right; margin: 22px 0 0; color: var(--ink-2); -webkit-text-stroke: .35px currentColor; }
 
 /* ---------- DOCUMENTS ---------- */
