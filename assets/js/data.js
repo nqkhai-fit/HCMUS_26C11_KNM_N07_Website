@@ -23,7 +23,7 @@ window.N7_DATA = {
     photo: "photos/group.jpg",
     /* Thông tin nhóm (trang chủ). Mỗi dòng là một đoạn. */
     intro: [
-      "Bảy người và những cuộc họp thâu đêm.",
+      "Trong gần 2 tháng, nhóm đã thực hiện một bộ phim về đề tài \"Ignorance: Can it be changed?\", với bối cảnh lấy cảm hứng từ chính quá trình làm việc nhóm và học tập trên trường. Hãy cùng tìm hiểu quá trình chuẩn bị và hoàn thành bộ phim và cùng khám phá cảm nghĩ của các diễn viên qua những bài viết trên website này nhé!"
       ""
     ],
     facts: [
